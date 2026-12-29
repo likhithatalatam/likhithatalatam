@@ -12,14 +12,7 @@
 <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=B.Tech+CSE+Graduate+🎓;Full+Stack+Developer+💻;Python+%7C+Java+%7C+JavaScript;Building+AI+and+LLM+Applications+🤖;Exploring+RAG+and+Generative+AI;Open+to+Software+Developer+Opportunities+🚀" alt="Typing SVG"/>
-
 <br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=likhithatalatam&color=0f2027&style=for-the-badge&label=PROFILE+VIEWS)
-![GitHub followers](https://img.shields.io/github/followers/likhithatalatam?style=for-the-badge&color=2c5364&logo=github)
 
 </div>
 
