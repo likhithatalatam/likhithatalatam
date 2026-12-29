@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=220&section=header&text=Hi%20There,%20I'm%20Likhitha%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20%7C%20AI%2FML&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=220&section=header&text=Hi%20There,%20I'm%20Likhitha%20👋&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Development%20%7C%20Full%20Stack%20Engineering&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://www.linkedin.com/in/likhitha-talatam/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -26,16 +26,16 @@ education: B.Tech Computer Science and Engineering (2026)
 role: Aspiring Software Developer
 focus:
   - Full Stack Development
-  - Artificial Intelligence & Machine Learning
-  - Generative AI & LLM Applications
   - Backend Development
+  - Software Engineering
+  - AI-powered Applications
 status: Open to Software Developer Opportunities
 ```
 
 - 🎓 B.Tech Computer Science and Engineering graduate.
 - 💻 Experienced in building full-stack applications using **React.js, Node.js, Express.js and MongoDB**.
 - 🐍 Strong programming foundation in **Python, Java and JavaScript**.
-- 🤖 Exploring **Generative AI, LLMs, Retrieval-Augmented Generation (RAG) and AI applications**.
+- 🤖 Experience exploring AI-powered applications and LLM integrations.
 - 🔗 Hands-on experience building RESTful APIs, authentication systems and database-driven applications.
 - 🗄️ Experience working with MongoDB and MySQL.
 - 🚀 Interested in developing practical, scalable software solutions.
@@ -45,11 +45,11 @@ status: Open to Software Developer Opportunities
 
 ### 🎯 Current Focus
 
-- 🤖 Building LLM-powered applications using Python and FastAPI.
-- 🧠 Exploring RAG pipelines, embeddings and vector databases.
 - ⚛️ Improving React.js and full-stack development skills.
 - ⚙️ Strengthening Data Structures and Algorithms.
+- 🖥️ Building scalable backend applications and REST APIs.
 - ☁️ Learning cloud deployment and software engineering practices.
+- 🤖 Exploring practical applications of Generative AI.
 - 💼 Actively seeking entry-level Software Developer opportunities.
 
 ---
@@ -78,15 +78,6 @@ status: Open to Software Developer Opportunities
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_APIs-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-**AI / Machine Learning / Generative AI**
-
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-5B47FB?style=for-the-badge)
-![Python](https://img.shields.io/badge/Sentence_Transformers-3776AB?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge)
-![LLM](https://img.shields.io/badge/LLM_Applications-7C3AED?style=for-the-badge)
-
 **Databases**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -109,6 +100,7 @@ status: Open to Software Developer Opportunities
 An AI-powered career assistant that uses LLMs and Retrieval-Augmented Generation to help users understand and improve their resumes.
 
 **Key Features**
+
 - 📄 PDF resume upload and text extraction.
 - 🧠 AI-powered resume analysis.
 - 💬 Conversational resume question answering using RAG.
@@ -122,6 +114,7 @@ An AI-powered career assistant that uses LLMs and Retrieval-Augmented Generation
 A full-stack e-commerce application featuring product browsing, shopping cart, order management and admin functionality.
 
 **Key Features**
+
 - 🛒 Product browsing and cart management.
 - 👤 User registration and authentication.
 - 🔐 JWT-based authentication and role-based access control.
@@ -137,6 +130,7 @@ A full-stack e-commerce application featuring product browsing, shopping cart, o
 A MERN Stack freelance marketplace connecting clients and freelancers through project management and real-time communication.
 
 **Key Features**
+
 - 📝 Project posting and proposal management.
 - 💬 Real-time chat using Socket.io.
 - 📊 Project tracking and submission workflows.
@@ -149,6 +143,7 @@ A MERN Stack freelance marketplace connecting clients and freelancers through pr
 An AI-powered classroom attendance management system that uses computer vision and facial recognition.
 
 **Key Features**
+
 - 📷 Facial recognition for classroom attendance.
 - 🤖 Automated attendance recording.
 - 👩‍🏫 Faculty and administrator authentication.
@@ -158,30 +153,6 @@ An AI-powered classroom attendance management system that uses computer vision a
 **Technologies:** `Python` `OpenCV` `Flask` `React.js` `TypeScript` `MySQL` `JWT`
 
 🔗 **Repository:** [AI Smart CCTV Attendance](https://github.com/likhithatalatam/AI-smart-cctv-attendance-for-classrooms)
-
----
-
-### 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=likhithatalatam&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="48%"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=likhithatalatam&theme=tokyonight&hide_border=true" width="48%"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=likhithatalatam&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="48%"/>
-
-</div>
-
-### 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=likhithatalatam&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
-
-</div>
 
 ---
 
@@ -203,7 +174,7 @@ An AI-powered classroom attendance management system that uses computer vision a
 
 <br/><br/>
 
-💬 **Open to:** Software Developer Roles · Python Developer Roles · AI/ML Opportunities · Full Stack Projects · Collaboration
+💬 **Open to:** Software Developer Roles · Python Developer Roles · Full Stack Projects · Collaboration
 
 </div>
 
@@ -213,6 +184,6 @@ An AI-powered classroom attendance management system that uses computer vision a
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer"/>
 
-**⭐ Thanks for visiting my profile — let's build something great together!**
+**Thank you for visiting my profile!**
 
 </div>
